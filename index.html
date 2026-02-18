@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FormGet</title>
+    <style>
+      body {
+        background-color: grey;
+      }
+      form {
+        background-color: white;
+        padding: 50px;
+        border-radius: 15px 0;
+      }
+      h1 {
+        color: rgb(12, 12, 85);
+        text-align: center;
+      }
+      span {
+        color: orange;
+      }
+      section {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        height: 100vh;
+      }
+      input {
+        width: 300px;
+        padding: 10px;
+        border-radius: 8px;
+        outline: none;
+        border: 2px solid grey;
+        margin-bottom: 10px;
+        /* margin-bottom is diffrent from ordinary margin but it work assamething
+        when marginf has four values its represent top right bottom and left
+        */
+        /* margin: 0 0 10px 0; */
+      }
+      .btn {
+        cursor: pointer;
+        border-radius: 10px;
+        border: none;
+        font-size: 13px;
+        color: white;
+        background-color: orangered;
+        padding: 10px 30px;
+        display: block;
+        margin: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <form>
+        <h1>Form<span>Get</span></h1>
+        <label for="fullname">Full Name</label><br />
+        <input
+          type="text"
+          id="fullname"
+          name="full_name"
+          placeholder="John Doe"
+        /><br />
+        <label for="email"> Email</label><br />
+        <input
+          type="text"
+          id="email"
+          name="email"
+          placeholder="johndoe@info.com"
+        /><br />
+        <label for="number"> Contact Number</label><br />
+        <input
+          type="number"
+          id="number"
+          name="number"
+          placeholder="66677556"
+        /><br />
+        <label for="password"> Password</label><br />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="Password"
+        /><br /><br />
+        <button class="btn">Submit</button>
+      </form>
+    </section>
+  </body>
+</html>
